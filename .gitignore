@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.wedding-qr/
+.env*
+!.env.example
+.netlify/
+.vercel/
